@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "StepGo quota",
+    "description": "Shows the quota that the StepGo CLI reports for your API key as a compact reading under the message composer and in the sidebar foot. The Host runs `stepgo usage`, parses the plan, the used, total, and remaining amounts, and serves the reading over the authenticated connection; nothing is hard-coded to one account or plan. Open the reading for the plan name and period, the used, total, and remaining amounts, the account StepGo reports, and the time of the last read. Every open page reads once on load and again every five minutes, and the refresh action in the panel runs the command immediately. Disabling the plugin removes both readings; the StepGo CLI keeps working unchanged."
+  }
+}

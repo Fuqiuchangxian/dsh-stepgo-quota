@@ -1,0 +1,57 @@
+{
+  "name": "dsh-stepgo-quota",
+  "version": "1.0.0",
+  "description": "Display real-time StepGo CLI API quota under the composer and in the sidebar footer of DeepSeek Harness.",
+  "license": "MIT",
+  "author": "坏毛巾大盗 <Fuqiuchangxian@users.noreply.github.com> (https://github.com/Fuqiuchangxian)",
+  "homepage": "https://github.com/Fuqiuchangxian/dsh-stepgo-quota#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Fuqiuchangxian/dsh-stepgo-quota.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Fuqiuchangxian/dsh-stepgo-quota/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "dsh-bundle",
+    "stepgo",
+    "quota",
+    "usage"
+  ],
+  "type": "module",
+  "engines": {
+    "dsh": "^0.3.0-rc.1"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}

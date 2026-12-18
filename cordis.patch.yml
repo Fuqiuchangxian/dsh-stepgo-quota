@@ -1,0 +1,8 @@
+- insert:
+    - id: stepgo-quota
+      name: dsh-stepgo-quota
+      config:
+        # Leave empty to resolve `stepgo` from standard install locations and PATH.
+        binary: ''
+        timeoutMs: 20000
+        cacheMs: 10000
